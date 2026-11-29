@@ -41,6 +41,12 @@ AI-based smart attendance system with **Face Recognition** and **Face Liveness D
  
 ## Architecture
  
+![VisionAI Pro Architecture Diagram](architecture.png)
+ 
+*Figure: End-to-end architecture – clients, React/Flask layers, Cognito, Rekognition, DynamoDB and the EC2/Nginx infrastructure.*
+ 
+### Request flow (text view)
+ 
 ```
                          INTERNET
                             │
@@ -123,6 +129,7 @@ smart-vision/
 ├── static/
 │   └── style.css
 │
+├── architecture.png            # Architecture diagram used in README
 └── liveness-ui/                # React + Vite Face Liveness frontend
     ├── .env                    # VITE_API_BASE_URL, VITE_COGNITO_IDENTITY_POOL_ID
     ├── vite.config.js
