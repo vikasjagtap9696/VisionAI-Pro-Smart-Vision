@@ -27,7 +27,7 @@ LIVEVERIFY + SMARTPRESENCE
 
 .env
 
-VITE_API_BASE_URL=https://visionai.reyazclouddevops.click
+VITE_API_BASE_URL=https://vikasjagtap.tech
 
 VITE_COGNITO_IDENTITY_POOL_ID=
 ap-south-1:YOUR-REAL-IDENTITY-POOL-ID
@@ -42,9 +42,7 @@ const AWS_REGION =
 
 const API_BASE_URL =
     import.meta.env.VITE_API_BASE_URL
-    ||
-    "https://visionai.reyazclouddevops.click";
-
+    
 
 const IDENTITY_POOL_ID =
     import.meta.env.VITE_COGNITO_IDENTITY_POOL_ID;
