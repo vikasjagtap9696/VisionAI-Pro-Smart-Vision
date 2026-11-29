@@ -496,5 +496,5 @@ The platform also provides facial analysis, face comparison, celebrity recogniti
  
 ## Author
  
-Add your name, LinkedIn and GitHub links here.
+**Vikas Jagtap**
  
