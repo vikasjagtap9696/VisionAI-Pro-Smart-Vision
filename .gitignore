@@ -1,0 +1,33 @@
+# Python
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# Node.js
+node_modules/
+dist/
+.vite/
+
+# Environment and Secrets
+.env
+.env.*
+!.env.example
+.aws/
+.ssh/
+credentials
+*.pem
+*.key
+
+# Private Student Data
+uploads/
+student_images/
+attendance/
+*.db
+*.sqlite3
+
+# Temporary Files
+*.log
+*.swp
+*.swo
+.cache/
